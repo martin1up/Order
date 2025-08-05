@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js"></script>
+    <title>Fotogram</title>
+</head>
+<body>
+    <header>
+        <img src="./logo/Fotogram_Logo.svg" alt="Fotogram Logo">
+    </header>
+    <main>
+        <h1>Your personal photo album</h1>
+        <section class="pictures">
+
+  <div onclick="toggleDNone('amselBig'); toggleDNone('overlay')" class="picture amsel"></div>
+  <div onclick="toggleDNone('bisonBig'); toggleDNone('overlay')" class="picture bison"></div>
+  <div onclick="toggleDNone('eichhoernchenBig'); toggleDNone('overlay')" class="picture eichhoernchen"></div>
+  <div onclick="toggleDNone('eulenBig'); toggleDNone('overlay')" class="picture eulen"></div>
+  <div onclick="toggleDNone('froschBig'); toggleDNone('overlay')" class="picture frosch"></div>
+  <div onclick="toggleDNone('haubentaucherBig'); toggleDNone('overlay')" class="picture haubentaucher"></div>
+  <div onclick="toggleDNone('robbenBig'); toggleDNone('overlay')" class="picture robben"></div>
+  <div onclick="toggleDNone('schmetterlingeBig'); toggleDNone('overlay')" class="picture schmetterlinge"></div>
+
+  <div id="overlay" class="overlay d-none"></div>
+
+  <div class="bg-picture d-none" id="amselBig">
+    <div class="amsel picture-big"></div>
+    <button class="button-close" onclick="toggleDNone('amselBig'); toggleDNone('overlay')">✖</button>
+    <button class="button-left" onclick="toggleDNone('amselBig'); toggleDNone('schmetterlingeBig')">←</button>
+    <button class="button-right" onclick="toggleDNone('amselBig'); toggleDNone('bisonBig')">→</button>
+  </div>
+
+  <div class="bg-picture d-none" id="bisonBig">
+    <div class="bison picture-big"></div>
+    <button class="button-close" onclick="toggleDNone('bisonBig'); toggleDNone('overlay')">✖</button>
+    <button class="button-left" onclick="toggleDNone('bisonBig'); toggleDNone('amselBig')">←</button>
+    <button class="button-right" onclick="toggleDNone('bisonBig'); toggleDNone('eichhoernchenBig')">→</button>
+  </div>
+
+  <div class="bg-picture d-none" id="eichhoernchenBig">
+    <div class="eichhoernchen picture-big"></div>
+    <button class="button-close" onclick="toggleDNone('eichhoernchenBig'); toggleDNone('overlay')">✖</button>
+    <button class="button-left" onclick="toggleDNone('eichhoernchenBig'); toggleDNone('bisonBig')">←</button>
+    <button class="button-right" onclick="toggleDNone('eichhoernchenBig'); toggleDNone('eulenBig')">→</button>
+  </div>
+
+  <div class="bg-picture d-none" id="eulenBig">
+    <div class="eulen picture-big"></div>
+    <button class="button-close" onclick="toggleDNone('eulenBig'); toggleDNone('overlay')">✖</button>
+    <button class="button-left" onclick="toggleDNone('eulenBig'); toggleDNone('eichhoernchenBig')">←</button>
+    <button class="button-right" onclick="toggleDNone('eulenBig'); toggleDNone('froschBig')">→</button>
+  </div>
+
+  <div class="bg-picture d-none" id="froschBig">
+    <div class="frosch picture-big"></div>
+    <button class="button-close" onclick="toggleDNone('froschBig'); toggleDNone('overlay')">✖</button>
+    <button class="button-left" onclick="toggleDNone('froschBig'); toggleDNone('eulenBig')">←</button>
+    <button class="button-right" onclick="toggleDNone('froschBig'); toggleDNone('haubentaucherBig')">→</button>
+  </div>
+
+  <div class="bg-picture d-none" id="haubentaucherBig">
+    <div class="haubentaucher picture-big"></div>
+    <button class="button-close" onclick="toggleDNone('haubentaucherBig'); toggleDNone('overlay')">✖</button>
+    <button class="button-left" onclick="toggleDNone('haubentaucherBig'); toggleDNone('froschBig')">←</button>
+    <button class="button-right" onclick="toggleDNone('haubentaucherBig'); toggleDNone('robbenBig')">→</button>
+  </div>
+
+  <div class="bg-picture d-none" id="robbenBig">
+    <div class="robben picture-big"></div>
+    <button class="button-close" onclick="toggleDNone('robbenBig'); toggleDNone('overlay')">✖</button>
+    <button class="button-left" onclick="toggleDNone('robbenBig'); toggleDNone('haubentaucherBig')">←</button>
+    <button class="button-right" onclick="toggleDNone('robbenBig'); toggleDNone('schmetterlingeBig')">→</button>
+  </div>
+
+  <div class="bg-picture d-none" id="schmetterlingeBig">
+    <div class="schmetterlinge picture-big"></div>
+    <button class="button-close" onclick="toggleDNone('schmetterlingeBig'); toggleDNone('overlay')">✖</button>
+    <button class="button-left" onclick="toggleDNone('schmetterlingeBig'); toggleDNone('robbenBig')">←</button>
+    <button class="button-right" onclick="toggleDNone('schmetterlingeBig'); toggleDNone('amselBig')">→</button>
+  </div>
+</section>
+
+    </main>
+    <footer>
+        <img src="./img/company_logo.png" alt="Developer Akademie Logo">
+    </footer>
+</body>
+</html>
